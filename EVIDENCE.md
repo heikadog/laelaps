@@ -723,6 +723,7 @@ These stipulations prevent innocent people from being unfairly labelled, as we'r
 1. Kryiak Stormfeather (@kryiak.bsky.social/@lewdfeathers.bsky.social), also known as Ryken, admitted to being a zoophile in a private Telegram DM, and collected and distributed animal sexual abuse media. We've archived proof of Kryiak's alias, Ryken, belonging to him: (<https://archive.today/0U19G>). In addition, we've archived proof of him admitting to being a zoophile: (<https://archive.today/ALcs3>), and distributing animal sexual abuse media: (<https://archive.today/rAXp6>).
 1. Exit Mouse (@exitmouse.rocks) is Toggle, an open zoophile who runs a zoophilic podcast. We've labelled the account as an Outed Zoophile because it's not explicitly a zoophile. An article by Dogpatch Press details the link between the aliases: (<https://archive.today/scBpx>).
 1. Buck Riley (@smoochthispooch.bsky.social) is Toggle, an open zoophile who runs a zoophilic podcast. We've labelled the account as an Outed Zoophile because it's not explicitly a zoophile. An article by Dogpatch Press details the link between the aliases: (<https://archive.today/scBpx>).
+1. Oddotts (@oddotts.bsky.social/@oddalts.bsky.social) was outed as a zoophile. Replying in a journal entry on Inkbunny, they wrote, "Honestly didnt think ya supported da zooies, its really cool to know a person I see around a lot is a ally!": (<https://archive.today/CXY2o>).
 
 ### Incidents
 
