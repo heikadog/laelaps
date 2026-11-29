@@ -567,6 +567,7 @@ These stipulations prevent innocent people from being unfairly labelled, as we'r
 1. BaddPupp (@baddpupp.bsky.social) is an open zoophile.
 1. Feralis (@feralistica.bsky.social) is an open zoophile.
 1. Ari (@crossfoxari.bsky.social) is an open zoophile.
+1. Timberrw69 (@timberrw69.bsky.social) is an open zoophile.
 
 ### Interacts with Zoophiles
 
