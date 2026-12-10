@@ -727,7 +727,7 @@ These stipulations prevent innocent people from being unfairly labelled, as we'r
 1. Exit Mouse (@exitmouse.rocks) is Toggle, an open zoophile who runs a zoophilic podcast. We've labelled the account as an Outed Zoophile because it's not explicitly a zoophile. An article by Dogpatch Press details the link between the aliases: (<https://archive.today/scBpx>).
 1. Buck Riley (@smoochthispooch.bsky.social) is Toggle, an open zoophile who runs a zoophilic podcast. We've labelled the account as an Outed Zoophile because it's not explicitly a zoophile. An article by Dogpatch Press details the link between the aliases: (<https://archive.today/scBpx>).
 1. Oddotts (@oddotts.bsky.social/@oddalts.bsky.social) was outed as a zoophile. Replying in a journal entry on Inkbunny, they wrote, "Honestly didnt think ya supported da zooies, its really cool to know a person I see around a lot is a ally!": (<https://archive.today/CXY2o>).
-1. AdineTheVixen (@conservfurry99.bsky.social) was outed as a zoophile. On a public zoophilic forum in February 2025, he was under the alias CeteceanLover23, identiifed himself as CeteceanLover23 in relation to a Furry Raiders podcast, and moved to the ConservFurry99 alias in September 2025: (<https://archive.today/EkQ5D>). He later adopted the display name of Adine that year: (<https://archive.today/Ww4Cv>).
+1. AdineTheVixen (@conservfurry99.bsky.social) was outed as a zoophile. On a public zoophilic forum in February 2025, he was under the alias CeteceanLover23, identiifed himself as CeteceanLover23 in relation to a Furry Raiders podcast, and moved to the ConservFurry99 alias in September 2025: (<https://archive.today/leslH>). He later adopted the display name of Adine that year: (<https://archive.today/Ww4Cv>).
 
 ### Incidents
 
