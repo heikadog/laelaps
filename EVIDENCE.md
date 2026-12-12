@@ -570,7 +570,7 @@ These stipulations prevent innocent people from being unfairly labelled, as we'r
 1. Beau (@st1nkbugzooey.bsky.social) is an open zoophile.
 1. PonyMagician (@ponymagician32.bsky.social) is an open zoophile.
 1. Pup Sera (@serathezoohusky.bsky.social) is an open zoophile.
-1. Pebble Yume (@pebbleyume.bsky.social) is an open zoophile.
+1. Pebble (@pebbleyume.bsky.social) is an open zoophile.
 
 ### Interacts with Zoophiles
 
