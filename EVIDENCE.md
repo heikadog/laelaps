@@ -574,6 +574,7 @@ These stipulations prevent innocent people from being unfairly labelled, as we'r
 1. Huffy (@huffy06.bsky.social) is an open zoophile.
 1. Dust (@dustnomad.bsky.social) is an open zoophile.
 1. dogtoy (@sheath.bsky.social) is an open zoophile.
+1. yexyzoo (@yexyzoo.bsky.social) is an open zoophile.
 
 ### Interacts with Zoophiles
 
