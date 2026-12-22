@@ -577,6 +577,7 @@ These stipulations prevent innocent people from being unfairly labelled, as we'r
 1. yexyzoo (@yexyzoo.bsky.social) is an open zoophile.
 1. Jessie (@kittyyxd.myatproto.social) is an open zoophile.
 1. transtistic (@awoofs.bsky.social) is an open zoophile.
+1. RabidSlutt (ICE OUT) (@wake-up-f1lthy.bsky.social) is an open zoophile.
 
 ### Interacts with Zoophiles
 
