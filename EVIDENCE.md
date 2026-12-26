@@ -578,6 +578,7 @@ These stipulations prevent innocent people from being unfairly labelled, as we'r
 1. Jessie (@kittyyxd.myatproto.social) is an open zoophile.
 1. transtistic (@awoofs.bsky.social) is an open zoophile.
 1. RabidSlutt (@wake-up-f1lthy.bsky.social) is an open zoophile.
+1. seczoo (@seczoo.bsky.social) is an open zoophile.
 
 ### Interacts with Zoophiles
 
