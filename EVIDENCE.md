@@ -579,6 +579,10 @@ These stipulations prevent innocent people from being unfairly labelled, as we'r
 1. transtistic (@awoofs.bsky.social) is an open zoophile.
 1. RabidSlutt (@wake-up-f1lthy.bsky.social) is an open zoophile.
 1. seczoo (@seczoo.bsky.social) is an open zoophile.
+1. PervBear (@prvbear26.bsky.social) is an open zoophile. Their profile picture is a zeta, and "perv" is a dogwhistle used in paraphile spaces.
+1. Quin (@zetaquin.bsky.social) is an open zoophile.
+1. CuntPup (@c7ntpuppy.bsky.social) is an open zoophile.
+1. Extremetaboodegenlover (@extremetaboolover.bsky.social) is an open zoophile.
 
 ### Interacts with Zoophiles
 
