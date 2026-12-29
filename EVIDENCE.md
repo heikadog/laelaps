@@ -583,6 +583,7 @@ These stipulations prevent innocent people from being unfairly labelled, as we'r
 1. Quin (@zetaquin.bsky.social) is an open zoophile.
 1. CuntPup (@c7ntpuppy.bsky.social) is an open zoophile.
 1. Extremetaboodegenlover (@extremetaboolover.bsky.social) is an open zoophile.
+1. BlueMagician32 (@bluemagician32.bsky.social) is an open zoophile.
 
 ### Interacts with Zoophiles
 
