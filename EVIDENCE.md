@@ -585,6 +585,7 @@ These stipulations prevent innocent people from being unfairly labelled, as we'r
 1. Extremetaboodegenlover (@extremetaboolover.bsky.social) is an open zoophile.
 1. BlueMagician32 (@bluemagician32.bsky.social) is an open zoophile.
 1. Nene Strawberry (@aloeverastraberry4.afrolatinsky.app) is an open zoophile.
+1. Doggy (@doggy94.bsky.social) is an open zoophile.
 
 ### Interacts with Zoophiles
 
